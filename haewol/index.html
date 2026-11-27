@@ -10,14 +10,13 @@
 <body>
 <div id="loader">
   <div class="ld-mark">HAEWOL</div>
-  <div class="ld-bar"><i id="ldfill"></i></div>
-  <div class="ld-pct" id="ldpct">0</div>
+  <div class="ld-row"><div class="ld-bar"><i id="ldfill"></i></div><div class="ld-pct" id="ldpct">0</div></div>
 </div>
 
 <header class="nav">
-  <a class="brand" href="#top"><span class="moon"></span>HAEWOL</a>
-  <nav><a href="#journey">The Journey</a><a href="#tower">Residences</a><a href="#visit">Private Viewing</a></nav>
-  <span class="nav-r">Concept Residence · MMXXVI</span>
+  <a class="brand" href="#top">HAEWOL</a>
+  <nav><a href="#journey">여정</a><a href="#tower">레지던스</a><a href="#visit">방문 예약</a></nav>
+  <span class="nav-r">2026</span>
 </header>
 
 <main id="top">
@@ -25,19 +24,17 @@
   <section class="hero" id="hero">
     <div class="h-stage">
       <img class="h-bg" src="/img/hero_bg.jpg" alt="" />
-      <div class="h-word"><span>HAEWOL</span></div>
-      <div class="h-reflect"><span>HAEWOL</span></div>
+      <div class="h-word"><span>Haewol</span></div>
+      <div class="h-reflect"><span>Haewol</span></div>
       <img class="h-tower" src="/img/hero_tower.png" alt="HAEWOL tower" />
       <div class="h-shade"></div>
     </div>
     <div class="h-copy">
-      <p class="kick">Oceanfront Residences · Busan</p>
-      <p class="h-sub">바다 위의 달, <em>해월</em></p>
+      <p class="h-line">A residence that keeps the moon a little longer.</p>
+      <p class="h-kr">달이 조금 더 오래 머무는 집, 해월</p>
     </div>
-    <div class="h-meta">
-      <span>60 Floors</span><span>Sky Pool</span><span>Concept 2026</span>
-    </div>
-    <div class="scrollcue"><i></i>Scroll to enter</div>
+    <div class="h-meta">60층 · 스카이 풀 · 부산</div>
+    <div class="scrollcue"><i></i>스크롤</div>
   </section>
 
   <!-- JOURNEY: Higgsfield video frames scrubbed by scroll -->
@@ -47,7 +44,7 @@
       <div class="j-vig"></div>
       <div class="j-titles" id="jt"></div>
       <div class="j-progress"><i id="jp"></i></div>
-      <div class="j-count" id="jn">01 / 05</div>
+      <div class="j-count" id="jn">01/05</div>
     </div>
   </section>
 
@@ -56,19 +53,18 @@
     <div class="t-sticky">
       <canvas id="tc"></canvas>
       <div class="t-copy">
-        <p class="kick">Residences</p>
-        <h2>Choose<br/><em>your floor.</em></h2>
-        <p class="t-help">마우스를 위아래로 움직여 층을 고르고, 클릭해 보세요.</p>
+        <h2>Choose<br/>your floor</h2>
+        <p class="t-help">마우스를 위아래로 움직여 층을 고르고,<br/>클릭하면 그 층으로 들어가요.</p>
       </div>
       <div class="t-card" id="tcard">
-        <p class="t-fl"><b id="tfl">48</b><span>Floor</span></p>
+        <p class="t-fl"><b id="tfl">48</b><span>층</span></p>
         <dl>
-          <div><dt>Type</dt><dd id="ttype">Sky Residence</dd></div>
-          <div><dt>Area</dt><dd id="tarea">214 m²</dd></div>
-          <div><dt>Bedrooms</dt><dd id="tbed">3</dd></div>
-          <div><dt>View</dt><dd id="tview">Moon Path · Bay</dd></div>
+          <div><dt>타입</dt><dd id="ttype">Sky Residence</dd></div>
+          <div><dt>면적</dt><dd id="tarea">214 m²</dd></div>
+          <div><dt>침실</dt><dd id="tbed">3</dd></div>
+          <div><dt>전망</dt><dd id="tview">Moon Path · Bay</dd></div>
         </dl>
-        <p class="t-note">Concept data · 가상 콘셉트</p>
+        <p class="t-note">가상 콘셉트 데이터</p>
       </div>
     </div>
   </section>
@@ -76,13 +72,13 @@
   <section class="visit" id="visit">
     <img class="v-bg" src="/img/k6.jpg" alt="" />
     <div class="v-inner">
-      <p class="kick">Private Viewing</p>
-      <h2>Where the moon<br/><em>meets the sea.</em></h2>
-      <a class="btn" href="#top">Request a viewing</a>
+      <h2>Where the moon<br/>meets the sea</h2>
+      <p class="v-line">Private viewings by appointment.</p>
+      <a class="btn" href="#top">방문 예약하기</a>
     </div>
     <footer>
-      <span>© HAEWOL — fictional concept brand</span>
-      <span>Interactive 3D · Three.js × Higgsfield × Blender · designed &amp; built by JEONGGOK</span>
+      <span>© HAEWOL — 가상 콘셉트 브랜드</span>
+      <span>Three.js × Higgsfield × Blender — JEONGGOK</span>
     </footer>
   </section>
 </main>

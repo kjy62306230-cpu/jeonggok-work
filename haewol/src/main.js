@@ -19,16 +19,16 @@ document.querySelectorAll('a[href^="#"]').forEach((a) =>
 
 /* ---------- scenes (one per Higgsfield clip) ---------- */
 const SCENES = [
-  { no: '01 — Arrival', t: 'The Arrival', kr: '바다를 건너, 빛으로 들어서다' },
-  { no: '02 — Lobby', t: 'Hall of Light', kr: '트래버틴과 청동, 그리고 달빛' },
-  { no: '03 — Residence', t: 'Moon Room', kr: '달이 가장 오래 머무는 거실' },
-  { no: '04 — Rooftop', t: 'Edge of Water', kr: '수평선과 이어지는 하늘 수영장' },
-  { no: '05 — Dawn', t: 'First Light', kr: '해월, 바다 위의 달' },
+  { t: 'Arrival', en: 'Across the water, into the light.', kr: '바다를 건너, 빛으로 들어서다' },
+  { t: 'The Hall', en: 'Travertine, bronze and moonlight.', kr: '트래버틴과 청동, 그리고 달빛' },
+  { t: 'Moon Room', en: 'Where the moon stays longest.', kr: '달이 가장 오래 머무는 거실' },
+  { t: 'The Edge', en: 'A pool that runs into the horizon.', kr: '수평선과 이어지는 하늘 수영장' },
+  { t: 'First Light', en: 'Haewol — the moon over the sea.', kr: '해월, 바다 위의 달' },
 ];
 const jt = document.getElementById('jt');
 SCENES.forEach((s) => {
   const d = document.createElement('div'); d.className = 'jt';
-  d.innerHTML = `<p class="no">${s.no}</p><h3>${s.t}</h3><p>${s.kr}</p>`;
+  d.innerHTML = `<h3>${s.t}</h3><div class="side"><p>${s.en}</p><small>${s.kr}</small></div>`;
   jt.appendChild(d);
 });
 const titles = [...jt.children];
@@ -59,7 +59,7 @@ setTimeout(() => lenis.start(), 600);
 /* ---------- hero ---------- */
 const bg = document.querySelector('.h-bg'), tower = document.querySelector('.h-tower');
 const word = document.querySelector('.h-word'), refl = document.querySelector('.h-reflect');
-gsap.from('.h-word span', { yPercent: 18, opacity: 0, letterSpacing: '0.3em', duration: 2.4, ease: 'expo.out', delay: 0.5 });
+gsap.from('.h-word span', { yPercent: 40, opacity: 0, duration: 2.2, ease: 'expo.out', delay: 0.5 });
 gsap.from('.h-reflect span', { opacity: 0, duration: 2.4, ease: 'power2.out', delay: 1.0 });
 gsap.from(['.h-copy', '.h-meta', '.scrollcue', '.nav'], { opacity: 0, y: 20, duration: 1.6, stagger: 0.12, ease: 'power3.out', delay: 1.2 });
 gsap.from('.h-stage', { scale: 1.12, duration: 3.2, ease: 'expo.out', delay: 0.3 });
@@ -108,7 +108,7 @@ ScrollTrigger.create({
     target = k * per + ease * (per - 1);
     titles.forEach((t, i) => t.classList.toggle('on', i === k && local > 0.66));
     jp.style.height = st.progress * 100 + '%';
-    jn.textContent = `${String(k + 1).padStart(2, '0')} / ${String(SCENES.length).padStart(2, '0')}`;
+    jn.textContent = `${String(k + 1).padStart(2, '0')}/${String(SCENES.length).padStart(2, '0')}`;
   },
 });
 (function loop() { cur += (target - cur) * 0.18; draw(cur); requestAnimationFrame(loop); })();
