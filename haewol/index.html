@@ -15,7 +15,7 @@
 
 <header class="nav">
   <a class="brand" href="#top">HAEWOL</a>
-  <nav><a href="#journey">여정</a><a href="#tower">레지던스</a><a href="#visit">방문 예약</a></nav>
+  <nav><a href="#journey">여정</a><a href="#moonpath">하룻밤</a><a href="#tower">레지던스</a><a href="#plan">평면</a><a href="#visit">방문 예약</a></nav>
   <span class="nav-r">2026</span>
 </header>
 
@@ -48,6 +48,16 @@
     </div>
   </section>
 
+  <!-- MOON PATH: one night in Three.js (shader ocean + sky + moon arc) -->
+  <section class="moonpath" id="moonpath">
+    <div class="mp-sticky">
+      <canvas id="mpc"></canvas>
+      <div class="mp-top"><span>One night at Haewol</span><span>해월의 하룻밤</span></div>
+      <div class="mp-clock" id="mpclock">18:30</div>
+      <div class="mp-ev" id="mpev"><b id="mpkr">해가 진다</b><span id="mpen">The sun leaves the bay.</span></div>
+    </div>
+  </section>
+
   <!-- TOWER: Blender model in Three.js -->
   <section class="tower" id="tower">
     <div class="t-sticky">
@@ -67,6 +77,37 @@
         <p class="t-note">가상 콘셉트 데이터</p>
       </div>
     </div>
+  </section>
+
+  <!-- PLAN: blueprint → walls → furniture -->
+  <section class="plan" id="plan">
+    <div class="pl-sticky">
+      <canvas id="plc"></canvas>
+      <div id="pllabels" class="pl-labels"></div>
+      <div class="pl-copy">
+        <h2>The plan</h2>
+        <p>Sky Residence · 47층 · 164 m²</p>
+        <small>도면이 그려지고, 벽이 서고, 가구가 놓여요.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATERIALS -->
+  <section class="materials" id="materials">
+    <div class="ma-sticky">
+      <h2 class="ma-title">Made of<br/>four things</h2>
+      <canvas id="mac"></canvas>
+      <div id="macaps" class="ma-caps"></div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="numbers" id="numbers">
+    <div class="nb"><b data-n="60">0</b><span>층</span></div>
+    <div class="nb"><b data-n="128">0</b><span>세대</span></div>
+    <div class="nb"><b data-n="42">0</b><span>m 스카이 풀</span></div>
+    <div class="nb"><b data-n="270">0</b><span>° 오션뷰</span></div>
+    <p class="nb-note">가상 콘셉트 수치</p>
   </section>
 
   <section class="visit" id="visit">

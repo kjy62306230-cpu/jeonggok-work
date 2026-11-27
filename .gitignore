@@ -3,5 +3,3 @@ dist/
 */dist/
 .DS_Store
 *.log
-deploy.ok
-deploy.log

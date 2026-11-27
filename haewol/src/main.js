@@ -2,6 +2,9 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import { initTower } from './tower.js';
+import { initMoonPath } from './moonpath.js';
+import { initPlan } from './plan.js';
+import { initMaterials } from './materials.js';
 import FR from './frames.json';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -53,6 +56,9 @@ await new Promise((resolve) => {
   }
 });
 await initTower(document.getElementById('tc'));
+initMoonPath(document.getElementById('mpc'), { clock: document.getElementById('mpclock'), kr: document.getElementById('mpkr'), en: document.getElementById('mpen'), box: document.getElementById('mpev') });
+initPlan(document.getElementById('plc'), document.getElementById('pllabels'));
+initMaterials(document.getElementById('mac'), document.getElementById('macaps'));
 document.getElementById('loader').classList.add('done');
 setTimeout(() => lenis.start(), 600);
 
@@ -117,3 +123,10 @@ gsap.fromTo('#jc', { opacity: 0 }, { opacity: 1, ease: 'none', scrollTrigger: { 
 /* ---------- visit ---------- */
 gsap.from('.v-inner > *', { opacity: 0, y: 50, stagger: 0.12, scrollTrigger: { trigger: '#visit', start: 'top 70%', end: 'top 15%', scrub: 1 } });
 gsap.fromTo('.v-bg', { scale: 1.18 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: '#visit', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+
+/* ---------- numbers count up ---------- */
+document.querySelectorAll('.nb b').forEach((el) => {
+  const o = { v: 0 };
+  gsap.to(o, { v: +el.dataset.n, duration: 2, ease: 'power3.out', onUpdate: () => { el.textContent = Math.round(o.v); },
+    scrollTrigger: { trigger: '#numbers', start: 'top 70%', once: true } });
+});

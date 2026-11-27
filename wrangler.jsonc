@@ -1,9 +1,6 @@
 {
+  // jeonggok.com/work/* — served through the main jeonggok worker
   "name": "jeonggok-work",
-  "account_id": "43fb90a23be2d1e5ee7c76c453afd801",
   "compatibility_date": "2026-11-01",
-  "assets": {
-    "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
 }
