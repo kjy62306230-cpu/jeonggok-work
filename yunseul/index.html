@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>윤슬 YUNSEUL — A glass pavilion on the sea (Concept)</title>
+<meta name="description" content="YUNSEUL — a fictional glass art pavilion on the sea. Interactive 3D concept by JEONGGOK." />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="gl"></canvas>
+<header class="nav">
+  <a class="brand" href="#top"><b>윤슬</b> Yunseul</a>
+  <span class="nav-c" id="navc">Pavilion on the sea · Exhibition 01</span>
+  <a href="#info">Visit</a>
+</header>
+<main id="top">
+  <section class="intro">
+    <h1><span class="k">윤슬</span><span class="e">Light on water,<br/>five works inside.</span></h1>
+    <p class="hint">Scroll to walk in</p>
+  </section>
+  <section class="walk" id="walk">
+    <div class="w-sticky">
+      <div class="card" id="card">
+        <p class="no" id="cno">01 / 05</p>
+        <h2 id="ctitle">Tide</h2>
+        <p class="meta" id="cmeta">Oil on canvas · 180 × 240 cm</p>
+        <p class="desc" id="cdesc"></p>
+        <p class="tap">작품을 클릭하면 가까이 볼 수 있어요</p>
+      </div>
+      <div class="rail"><i id="rail"></i></div>
+    </div>
+  </section>
+  <section class="info" id="info">
+    <div class="i-grid">
+      <h2>Visit<br/>the water.</h2>
+      <dl>
+        <div><dt>Hours</dt><dd>Tue – Sun, 11:00 – 21:00<br/>Sunset entry every evening</dd></div>
+        <div><dt>Where</dt><dd>A pier at the end of the bay<br/>(fictional location)</dd></div>
+        <div><dt>Ticket</dt><dd>Free · timed entry</dd></div>
+      </dl>
+    </div>
+    <footer><span>© 윤슬 YUNSEUL — fictional concept · artworks are AI-generated for this concept</span><span>Three.js × Higgsfield — JEONGGOK</span></footer>
+  </section>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

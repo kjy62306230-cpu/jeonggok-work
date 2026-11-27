@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SIGAK 시각 — Automatic watch (Concept)</title>
+<meta name="description" content="SIGAK — a fictional Busan watchmaker. Interactive 3D concept by JEONGGOK." />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="gl"></canvas>
+<header class="nav">
+  <a class="brand" href="#top">SIGAK<span>시각</span></a>
+  <nav><a href="#inside">Inside</a><a href="#make">Make it yours</a></nav>
+  <span class="live" id="live">00:00:00</span>
+</header>
+<main id="top">
+  <section class="sec hero" data-stage="0">
+    <h1>SIGAK</h1>
+    <div class="h-b"><p>Automatic · 38 mm · Made in Busan</p><p class="kr">지금 이 시각, 실제로 가는 시계입니다.</p></div>
+  </section>
+  <section class="sec inside" id="inside" data-stage="1">
+    <div class="st"><h2>Six layers,<br/>one second.</h2>
+      <ol id="parts">
+        <li data-p="0"><b>01</b>Sapphire crystal<span>사파이어 크리스털</span></li>
+        <li data-p="1"><b>02</b>Brushed bezel<span>헤어라인 베젤</span></li>
+        <li data-p="2"><b>03</b>Sunray dial<span>선레이 다이얼</span></li>
+        <li data-p="3"><b>04</b>Hands &amp; date<span>핸즈 · 날짜</span></li>
+        <li data-p="4"><b>05</b>Calibre SG-1<span>자동 무브먼트 · 28,800 vph</span></li>
+        <li data-p="5"><b>06</b>Case back<span>케이스 백</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="sec make" id="make" data-stage="2">
+    <div class="st r"><h2>Make it<br/>yours.</h2>
+      <div class="opt"><p>Dial</p><div class="sw" id="dial"><button data-c="0" class="on" style="--c:#16233a"></button><button data-c="1" style="--c:#d9cdb4"></button><button data-c="2" style="--c:#1f3a2c"></button><button data-c="3" style="--c:#6b2b22"></button></div></div>
+      <div class="opt"><p>Strap</p><div class="sw" id="strap"><button data-c="0" class="on" style="--c:#2b1d14"></button><button data-c="1" style="--c:#b9a27d"></button><button data-c="2" style="--c:#1b1d20"></button></div></div>
+      <p class="price">₩ 890,000 <small>예시 가격 · 가상 브랜드</small></p>
+    </div>
+  </section>
+  <section class="sec end" data-stage="3">
+    <div class="end-in"><h2>Time,<br/>kept by hand.</h2><a class="btn" href="#top">Reserve a SIGAK</a></div>
+    <footer><span>© SIGAK — fictional concept brand</span><span>Three.js — JEONGGOK</span></footer>
+  </section>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

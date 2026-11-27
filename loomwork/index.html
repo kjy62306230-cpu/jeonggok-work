@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LOOMWORK — AI agents that weave your work</title>
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="grain"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+      <path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".45"/>
+      <path d="M7 3c-2 4 2 6 0 9s2 6 0 9M17 3c2 4-2 6 0 9s-2 6 0 9" stroke="#F5A524" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    </svg>
+    LOOMWORK
+  </a>
+  <nav>
+    <a href="#connect">Platform</a>
+    <a href="#weave">Agents</a>
+    <a href="#peek">Product</a>
+    <a href="#cta">Pricing</a>
+  </nav>
+  <a class="btn sm" href="#cta">Book a demo</a>
+</header>
+
+<main id="top">
+  <section class="hero" data-stage="0">
+    <div class="inner">
+      <p class="eyebrow"><span class="dot"></span>ai operations platform — concept</p>
+      <h1 class="split">Your work,<br/><em>woven</em> by agents.</h1>
+      <p class="sub">Loomwork deploys a team of AI agents that read, decide and act across every tool you use — so operations keep running while you sleep.</p>
+      <div class="ctas">
+        <a class="btn" href="#cta">Hire your first agent</a>
+        <a class="btn ghost" href="#weave">Watch them work →</a>
+      </div>
+    </div>
+    <div class="scrollhint"><span></span>Scroll</div>
+  </section>
+
+  <section class="chapter" id="connect" data-stage="1">
+    <div class="sticky">
+      <div class="copy">
+        <p class="num">01/03 connect</p>
+        <h2>Every tool becomes<br/>a <em>thread</em>.</h2>
+        <p class="body">Plug in your inbox, sheets, CRM and calendar. Loomwork maps how work actually moves between them — no workflow diagrams to draw.</p>
+        <ul class="chips">
+          <li>Inbox</li><li>Sheets</li><li>CRM</li><li>Calendar</li><li>Docs</li><li>Payments</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="weave" data-stage="2">
+    <div class="sticky">
+      <div class="copy">
+        <p class="num">02/03 weave</p>
+        <h2>Agents pass work<br/><em>hand to hand</em>.</h2>
+        <p class="body">Each agent owns one job and hands the result to the next. You see every decision, and step in only when it matters.</p>
+      </div>
+      <div class="log" id="log">
+        <div class="log-h"><span class="live"></span>Live run · #2481</div>
+        <ol>
+          <li><b class="a1">Intake</b> read 14 new emails <i>0.8s</i></li>
+          <li><b class="a2">Analyst</b> matched 3 invoices to orders <i>1.2s</i></li>
+          <li><b class="a3">Scheduler</b> booked 2 follow-up calls <i>0.6s</i></li>
+          <li><b class="a1">Intake</b> flagged 1 refund request <i>0.4s</i></li>
+          <li><b class="a2">Analyst</b> updated the weekly sheet <i>0.9s</i></li>
+          <li><b class="a4">Closer</b> drafted replies for your review <i>1.1s</i></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="deliver" data-stage="3">
+    <div class="sticky">
+      <div class="copy">
+        <p class="num">03/03 deliver</p>
+        <h2>Finished work.<br/><em>Not more tabs.</em></h2>
+        <p class="body">At 9 a.m. you get one brief: what was done, what needs you, and what's next.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="peek" id="peek" data-stage="3">
+    <div class="peek-head">
+      <p class="num">product</p>
+      <h2>Watch the team<br/><em>at work</em>.</h2>
+    </div>
+    <div class="app" id="app">
+      <div class="app-bar"><i></i><i></i><i></i><span>loomwork.app / operations</span></div>
+      <div class="app-body">
+        <aside>
+          <p class="side-t">Agents</p>
+          <div class="agent"><span class="av a1"></span>Intake<em>running</em></div>
+          <div class="agent"><span class="av a2"></span>Analyst<em>running</em></div>
+          <div class="agent"><span class="av a3"></span>Scheduler<em>idle</em></div>
+          <div class="agent"><span class="av a4"></span>Closer<em>running</em></div>
+        </aside>
+        <div class="board">
+          <div class="col" data-col="0"><p>Inbox</p></div>
+          <div class="col" data-col="1"><p>In progress</p></div>
+          <div class="col" data-col="2"><p>Needs you</p></div>
+          <div class="col" data-col="3"><p>Done</p></div>
+        </div>
+      </div>
+      <div class="cursor c1"><svg viewBox="0 0 16 16"><path d="M1 1l5 14 2-6 6-2z"/></svg><span>Intake</span></div>
+      <div class="cursor c2"><svg viewBox="0 0 16 16"><path d="M1 1l5 14 2-6 6-2z"/></svg><span>Analyst</span></div>
+      <div class="cursor c3"><svg viewBox="0 0 16 16"><path d="M1 1l5 14 2-6 6-2z"/></svg><span>Closer</span></div>
+    </div>
+  </section>
+
+  <section class="cta" id="cta" data-stage="4">
+    <div class="inner c">
+      <h2 class="big">Hire your<br/><em>first agent.</em></h2>
+      <p class="sub">Set up in an afternoon. Cancel any time.</p>
+      <a class="btn lg" href="#top">Start weaving</a>
+    </div>
+    <footer>
+      <span>© LOOMWORK</span>
+      <span>Concept brand · designed &amp; built by JEONGGOK</span>
+    </footer>
+  </section>
+</main>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

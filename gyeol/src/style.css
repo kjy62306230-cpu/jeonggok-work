@@ -1,0 +1,33 @@
+/* Type: Song Myung (Korean display, OFL) · Gowun Batang (Korean text, OFL) · Familjen Grotesk (Latin UI, OFL) */
+@import "@fontsource/song-myung";
+@import "@fontsource/gowun-batang/400.css";
+@import "@fontsource/gowun-batang/700.css";
+@import "@fontsource-variable/familjen-grotesk";
+:root{--ink:#f6f1e7;--mute:rgba(246,241,231,.7);--line:rgba(246,241,231,.3);--d:"Song Myung",serif;--k:"Gowun Batang",serif;--g:"Familjen Grotesk Variable",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#14110d;color:var(--ink)}
+body{font-family:var(--k);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+#gl{position:fixed;inset:0;width:100vw;height:100vh;z-index:0}
+main{position:relative;z-index:2}
+.nav{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 44px;font-size:14px;text-shadow:0 1px 12px rgba(0,0,0,.4)}
+.brand{font-family:var(--d);font-size:32px;display:flex;align-items:baseline;gap:10px}
+.brand span{font-family:var(--g);font-size:12px;letter-spacing:.02em}
+.seasons{position:fixed;right:44px;bottom:36px;z-index:10;display:flex;gap:4px;background:rgba(20,17,13,.35);backdrop-filter:blur(10px);padding:6px;border-radius:40px}
+.seasons button{all:unset;cursor:pointer;font-family:var(--d);font-size:20px;padding:8px 16px;border-radius:30px;transition:background .4s,color .4s}
+.seasons button.on{background:var(--ink);color:#14110d}
+.sc{height:180vh;position:relative}
+.t{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 44px 14vh;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.t.r{align-items:flex-end;text-align:right}
+.n{font-family:var(--d);font-size:40px;opacity:.8}
+h1,h2{font-family:var(--d);font-weight:400;font-size:clamp(70px,8vw,150px);line-height:1.02;margin:10px 0 18px}
+.e{font-family:var(--g);font-size:18px;color:var(--mute)}
+.book{min-height:110vh;position:relative;display:flex;align-items:center;padding:0 44px;background:linear-gradient(transparent,rgba(20,17,13,.85) 35%)}
+.b-in{width:100%}
+.book h2{margin-bottom:40px}
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:960px}
+.rooms article{border-top:1px solid var(--line);padding-top:18px}
+.rooms h3{font-family:var(--d);font-weight:400;font-size:40px;margin-bottom:10px}
+.rooms p{font-size:17px;line-height:1.6;color:var(--mute)}
+.note{margin-top:34px;font-family:var(--g);font-size:12px;color:var(--mute)}
+footer{position:absolute;left:44px;right:44px;bottom:24px;display:flex;justify-content:space-between;font-family:var(--g);font-size:11px;color:var(--mute);padding-right:300px}

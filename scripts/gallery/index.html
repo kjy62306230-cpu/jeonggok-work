@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JEONGGOK — Interactive 3D Work</title>
+<meta name="description" content="AI로 만든 3D 인터랙티브 웹사이트 포트폴리오 — Three.js × Higgsfield × Blender, by JEONGGOK.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0c0e;color:#eeeae2;font-family:ui-sans-serif,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:flex-end;padding:56px 44px 40px;border-bottom:1px solid rgba(238,234,226,.14)}
+h1{font-size:clamp(48px,7vw,120px);line-height:.9;letter-spacing:-.045em;font-weight:800}
+header p{max-width:360px;font-size:15px;line-height:1.6;color:rgba(238,234,226,.6);text-align:right}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;padding:2px}
+.w{position:relative;display:block;overflow:hidden;background:#111}
+.w img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.9)}
+.w:hover img{transform:scale(1.04);filter:saturate(1.1)}
+.cap{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;padding:22px 24px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.cap b{font-size:34px;letter-spacing:-.03em}.cap span{display:block;font-size:13px;color:rgba(238,234,226,.7);margin-top:4px}
+.cap i{font-style:normal;font-family:ui-monospace,monospace;font-size:12px;color:rgba(238,234,226,.7);text-align:right}
+footer{display:flex;justify-content:space-between;padding:28px 44px;font-size:12px;color:rgba(238,234,226,.5)}
+@media (max-width:760px){.grid{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start;gap:20px}header p{text-align:left}}
+</style></head><body>
+<header><h1>Interactive<br>3D Work</h1><p>AI로 만든 3D 인터랙티브 웹사이트.<br>Three.js · Higgsfield · Blender — 정곡 JEONGGOK<br>모든 브랜드는 가상 콘셉트입니다.</p></header>
+<main class="grid">
+<a class="w" href="haewol/"><img src="thumbs/haewol.webp" alt=""><div class="cap"><div><b>HAEWOL</b><span>오션프런트 레지던스 · 시네마틱 스크롤 · 3D 층 선택 · 도면</span></div><i>01 · real estate</i></div></a>
+<a class="w" href="yunseul/"><img src="thumbs/yunseul.webp" alt=""><div class="cap"><div><b>윤슬 YUNSEUL</b><span>바다 위 유리 갤러리 · 3D 워크스루 · 작품 줌</span></div><i>02 · gallery</i></div></a>
+<a class="w" href="gyeol/"><img src="thumbs/gyeol.webp" alt=""><div class="cap"><div><b>결 GYEOL</b><span>한옥 스테이 · 먹 번짐 전환 · 사계절 셰이더</span></div><i>03 · stay</i></div></a>
+<a class="w" href="mool/"><img src="thumbs/mool.webp" alt=""><div class="cap"><div><b>MOOL 물</b><span>크래프트 소주 · 코드로 만든 병 · 분해 · 맛 전환</span></div><i>04 · product</i></div></a>
+<a class="w" href="sigak/"><img src="thumbs/sigak.webp" alt=""><div class="cap"><div><b>SIGAK 시각</b><span>실제로 가는 시계 · 분해도 · 컬러 컨피규레이터</span></div><i>05 · product</i></div></a>
+<a class="w" href="loomwork/"><img src="thumbs/loomwork.webp" alt=""><div class="cap"><div><b>LOOMWORK</b><span>AI 에이전트 자동화 SaaS · 노드 그래프 · 라이브 보드</span></div><i>06 · saas</i></div></a>
+</main>
+<footer><span>© JEONGGOK</span><a href="https://jeonggok.com/">jeonggok.com →</a></footer>
+</body></html>

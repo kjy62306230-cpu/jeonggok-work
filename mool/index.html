@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MOOL 물 — Korean craft soju (Concept)</title>
+<meta name="description" content="MOOL — a fictional Korean craft soju. Interactive 3D concept by JEONGGOK." />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="gl"></canvas>
+<header class="nav">
+  <a class="brand" href="#top">MOOL<span>물</span></a>
+  <nav><a href="#make">빚는 법</a><a href="#taste">세 가지 맛</a><a href="#pair">페어링</a></nav>
+  <a class="buy" href="#pair">Find a bottle</a>
+</header>
+<main id="top">
+  <section class="sec hero" data-stage="0">
+    <div class="h-l">
+      <p class="tag">Small-batch soju · Andong rice · 25%</p>
+      <h1>물처럼<br/>맑게.</h1>
+    </div>
+    <div class="h-r">
+      <p>Rice, water and nuruk.<br/>Distilled twice in copper,<br/>rested for a hundred days.</p>
+      <small>병을 마우스로 돌려 보세요</small>
+    </div>
+  </section>
+
+  <section class="sec make" id="make" data-stage="1">
+    <div class="split-copy">
+      <h2>Three things.<br/>Nothing else.</h2>
+      <ol>
+        <li><b class="cnt" data-n="70">0</b><span>%</span><em>안동 쌀</em><i>Andong rice, polished to 60%</i></li>
+        <li><b class="cnt" data-n="28">0</b><span>%</span><em>암반수</em><i>Bedrock water from 180 m</i></li>
+        <li><b class="cnt" data-n="2">0</b><span>%</span><em>누룩</em><i>Hand-pressed wheat nuruk</i></li>
+      </ol>
+      <small class="note">가상 브랜드 · 배합은 콘셉트 수치</small>
+    </div>
+  </section>
+
+  <section class="sec still" data-stage="2">
+    <div class="still-copy">
+      <h2>Twice<br/>through copper.</h2>
+      <p>첫 번째 증류는 힘을, 두 번째는 결을 남깁니다.<br/>병이 채워지는 속도로 천천히 스크롤해 보세요.</p>
+      <div class="gauge"><b id="abv">0.0</b><span>% ABV</span></div>
+    </div>
+  </section>
+
+  <section class="sec taste" id="taste" data-stage="3">
+    <div class="taste-copy">
+      <h2>Three<br/>expressions.</h2>
+      <div class="flv" id="flv">
+        <button data-i="0" class="on"><b>Original</b><span>쌀의 단맛, 마른 꽃</span></button>
+        <button data-i="1"><b>Yuzu</b><span>고흥 유자 껍질, 흰 후추</span></button>
+        <button data-i="2"><b>Pear</b><span>나주 배, 젖은 돌</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec pair" id="pair" data-stage="4">
+    <div class="pair-in">
+      <h2>Pour it<br/>cold.</h2>
+      <ul>
+        <li><b>4 °C</b><span>냉장 보관 후 바로</span></li>
+        <li><b>회 · 수육</b><span>담백한 안주와</span></li>
+        <li><b>375 ml</b><span>두 사람의 저녁</span></li>
+      </ul>
+      <a class="buy big" href="#top">Find a bottle</a>
+    </div>
+    <footer><span>© MOOL — fictional concept brand · 19세 미만 판매 금지 · 지나친 음주는 건강에 해롭습니다</span><span>Three.js — JEONGGOK</span></footer>
+  </section>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

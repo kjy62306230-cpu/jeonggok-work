@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>결 GYEOL — 한옥 스테이 (Concept)</title>
+<meta name="description" content="GYEOL — a fictional hanok stay. Interactive WebGL concept by JEONGGOK." />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="gl"></canvas>
+<header class="nav">
+  <a class="brand" href="#top">결<span>GYEOL</span></a>
+  <span class="nav-c">한옥 스테이 · 두 채, 하루 두 팀</span>
+  <a href="#book">예약</a>
+</header>
+<div class="seasons" id="seasons">
+  <button data-s="0" class="on">봄</button><button data-s="1">여름</button><button data-s="2">가을</button><button data-s="3">겨울</button>
+</div>
+<main id="top">
+  <section class="sc" data-i="0"><div class="t"><p class="n">一</p><h1>문을 열면,<br/>시간이 느려진다.</h1><p class="e">Open the gate and the day slows down.</p></div></section>
+  <section class="sc" data-i="1"><div class="t r"><p class="n">二</p><h2>마당에는<br/>자갈과 바람.</h2><p class="e">A courtyard of raked gravel and a single maple.</p></div></section>
+  <section class="sc" data-i="2"><div class="t"><p class="n">三</p><h2>대청에서<br/>차 한 잔.</h2><p class="e">Tea on old pine boards, doors wide open.</p></div></section>
+  <section class="sc" data-i="3"><div class="t r"><p class="n">四</p><h2>처마 아래<br/>별이 뜬다.</h2><p class="e">Stars come out under the eaves.</p></div></section>
+  <section class="book" id="book">
+    <div class="b-in">
+      <h2>두 채의 방</h2>
+      <div class="rooms">
+        <article><h3>안채 · 달</h3><p>온돌방 · 대청 · 툇마루<br/>2–4인 · 1박 32만 원부터</p></article>
+        <article><h3>사랑채 · 솔</h3><p>온돌방 · 작은 정원 · 노천 욕조<br/>2인 · 1박 28만 원부터</p></article>
+      </div>
+      <p class="note">오른쪽 아래에서 계절을 바꿔 보세요 · 가상 콘셉트, 가격은 예시</p>
+    </div>
+    <footer><span>© 결 GYEOL — fictional concept · photos are AI-generated</span><span>WebGL × Higgsfield — JEONGGOK</span></footer>
+  </section>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

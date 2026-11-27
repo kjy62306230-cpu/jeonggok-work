@@ -10,4 +10,5 @@ for (const w of workspaces) {
 }
 writeFileSync('dist/index.html', '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=https://jeonggok.com/"><title>JEONGGOK</title>');
 writeFileSync('dist/404.html', '<!doctype html><meta charset="utf-8"><title>404</title><p>Not found</p>');
+cpSync('scripts/gallery', 'dist/work', { recursive: true });
 console.log('built:', workspaces.join(', '));
