@@ -1,0 +1,6 @@
+{
+  "name": "jeonggok-work",
+  "private": true,
+  "workspaces": ["haewol"],
+  "scripts": { "build": "node scripts/build.mjs" }
+}
