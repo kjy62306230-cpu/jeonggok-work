@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORVANE NOX — 밤을 달리기 위해 만든 차 · 가상 브랜드</title>
+<meta name="description" content="ORVANE NOX는 정곡이 Claude · Higgsfield · Blender로 만든 가상 전기 그란투리스모 인터랙티브 웹 포트폴리오입니다. 실제 회사 · 제품과 관계없습니다.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Crect x='5' y='15' width='22' height='2' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="loader" aria-live="polite">
+  <div class="ld-mark">ORVANE</div>
+  <div class="ld-bar"><i></i></div>
+  <div class="ld-num"><span id="ldn">0</span>%</div>
+</div>
+
+<header class="nav">
+  <a class="wordmark" href="#hero" aria-label="ORVANE 처음으로">ORVANE</a>
+  <nav aria-label="섹션">
+    <a href="#design">디자인</a><a href="#xray">기술</a><a href="#cabin">실내</a><a href="#drive">주행</a><a href="#color">색상</a>
+  </nav>
+</header>
+<div class="lightbar" aria-hidden="true"><i id="pbar"></i></div>
+
+<main>
+  <!-- 1. 어둠 → 빛 -->
+  <section class="scene" id="hero" data-h="340">
+    <div class="sticky">
+      <canvas class="seq"></canvas>
+      <div class="shade"></div>
+      <p class="hint" id="hint">스크롤하면 불이 켜져요</p>
+      <div class="hero-copy" data-show="0.74">
+        <h1 class="model">NOX</h1>
+        <div class="hero-side">
+          <p class="kr-h">밤을 달리기 위해<br>만든 차</p>
+          <p class="sub">ORVANE의 첫 전기 그란투리스모.<br>빛 한 줄로 시작해 어둠 속에서 완성되는 실루엣.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 디자인: 측면 → 후면 → 휠 -->
+  <section class="scene" id="design" data-h="620">
+    <div class="sticky">
+      <canvas class="seq"></canvas>
+      <div class="shade"></div>
+      <div class="cap" data-seg="0"><p class="kr-h">선 하나로 그린 옆모습</p><p class="spec"><b>4,980</b> 전장 mm <span></span> <b>1,290</b> 전고 mm</p></div>
+      <div class="cap right" data-seg="1"><p class="kr-h">뒷모습은 빛으로 기억된다</p><p class="sub">양 끝까지 이어진 리어 라이트바, 포지드 카본 디퓨저</p></div>
+      <div class="cap" data-seg="2"><p class="kr-h">멈춰 있을 때도 빠르다</p><p class="spec"><b>21</b> 인치 터빈 휠 <span></span> 코퍼 캘리퍼</p></div>
+    </div>
+  </section>
+
+  <!-- 3. 반전: X-ray -->
+  <section class="scene" id="xray" data-h="560">
+    <div class="sticky">
+      <canvas class="seq" id="wipe"></canvas>
+      <canvas id="chassis" aria-label="실시간 3D 섀시. 드래그해서 돌려 보세요"></canvas>
+      <div class="shade"></div>
+      <div class="cap" data-at="0.06,0.4"><p class="kr-h">안을 보면</p><p class="sub">빛이 지나간 자리부터 속이 보여요</p></div>
+      <div class="cap right" data-at="0.5,0.66"><p class="kr-h">바닥 전체가 배터리</p></div>
+      <div class="xstats" data-at="0.74,1.01">
+        <div><b data-count="112">0</b><span>kWh 배터리</span></div>
+        <div><b data-count="2">0</b><span>개 모터 · 사륜구동</span></div>
+        <div><b data-count="760">0</b><span>kW 최고출력</span></div>
+        <p class="drag">드래그해서 돌려 보세요 · 블렌더로 직접 모델링한 실시간 3D</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 실내 -->
+  <section class="scene" id="cabin" data-h="480">
+    <div class="sticky">
+      <canvas class="seq"></canvas>
+      <div class="shade"></div>
+      <div class="cap" data-seg="0"><p class="kr-h">문은 하늘로 열린다</p><p class="sub">앞 기둥에 경첩을 단 버터플라이 도어</p></div>
+      <div class="dash" data-seg="1" aria-label="계기판">
+        <div class="d-speed"><b id="spd">0</b><span>km/h</span></div>
+        <div class="d-row"><span>주행 가능</span><b id="rng">612</b><span>km</span></div>
+        <div class="d-row"><span>배터리</span><b id="bat">86</b><span>%</span></div>
+        <div class="d-time" id="clk">22:41</div>
+      </div>
+      <div class="cap right" data-seg="1"><p class="kr-h">운전석은 조용하다</p><p class="sub">들리는 건 바람과 타이어뿐</p></div>
+    </div>
+  </section>
+
+  <!-- 5. 주행 -->
+  <section class="scene" id="drive" data-h="760">
+    <div class="sticky">
+      <canvas class="seq"></canvas>
+      <div class="shade"></div>
+      <div class="num" data-seg="0"><p class="big"><b data-count="2.9" data-dec="1">0</b><span>초</span></p><p class="sub">정지에서 100km/h까지</p></div>
+      <div class="num right" data-seg="1"><p class="big"><b data-count="612">0</b><span>km</span></p><p class="sub">한 번 충전으로 달리는 해안선</p></div>
+      <div class="num" data-seg="2"><p class="kr-h">젖은 노면에서도 같은 선으로</p></div>
+      <div class="num right" data-seg="3"><p class="big"><b data-count="305">0</b><span>km/h</span></p><p class="sub">최고속도</p></div>
+    </div>
+  </section>
+
+  <!-- 6. 색상 -->
+  <section class="scene" id="color" data-h="180">
+    <div class="sticky">
+      <div class="paint" id="paint">
+        <img src="./stills/side.webp" alt="그래파이트 NOX 측면" data-c="graphite" class="on">
+        <img src="./stills/white.webp" alt="펄 화이트 NOX 측면" data-c="white">
+        <img src="./stills/blue.webp" alt="미드나잇 블루 NOX 측면" data-c="blue">
+        <img src="./stills/copper.webp" alt="코퍼 NOX 측면" data-c="copper">
+      </div>
+      <div class="shade"></div>
+      <div class="color-ui">
+        <p class="kr-h">밤의 색을 고르세요</p>
+        <div class="swatches" role="radiogroup" aria-label="차 색상">
+          <button role="radio" aria-checked="true" data-c="graphite"><i style="--c:#3a3c40"></i>그래파이트</button>
+          <button role="radio" aria-checked="false" data-c="white"><i style="--c:#e9e9e6"></i>펄 화이트</button>
+          <button role="radio" aria-checked="false" data-c="blue"><i style="--c:#16233f"></i>미드나잇 블루</button>
+          <button role="radio" aria-checked="false" data-c="copper"><i style="--c:#8a4a2c"></i>코퍼</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. 엔딩 -->
+  <section class="scene" id="end" data-h="300">
+    <div class="sticky">
+      <canvas class="seq"></canvas>
+      <div class="end-copy" data-show="0.78">
+        <p class="kr-h">빛이 꺼지면, 이름만 남는다</p>
+        <p class="end-mark">ORVANE</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><b>ORVANE · NOX는 가상 브랜드예요.</b> 실제 회사 · 제품과 관계없어요.</p>
+    <p>정곡이 Claude · Higgsfield · Blender · Three.js로 만든 인터랙티브 웹 포트폴리오</p>
+    <a class="btn" href="https://jeonggok.com/">정곡에 제작 문의하기</a>
+  </footer>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
